@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@cityssm/bulma-js": "^1.0.0-rc.4",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "eslint-config-cityssm": "^58.2.0",
     "prettier-config-cityssm": "^2.2.0"
   }
